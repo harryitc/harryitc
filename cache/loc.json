@@ -84,6 +84,11 @@
   "commits": 76,
   "deletions": 123435
  },
+ "harryitc/cv": {
+  "additions": 10837,
+  "commits": 2,
+  "deletions": 0
+ },
  "harryitc/demo-java-spring": {
   "additions": 1851,
   "commits": 1,
@@ -188,6 +193,11 @@
   "additions": 82276,
   "commits": 333,
   "deletions": 42914
+ },
+ "harryitc/lms": {
+  "additions": 803349,
+  "commits": 1,
+  "deletions": 0
  },
  "harryitc/lms-course-manager-edx": {
   "additions": 5713,
