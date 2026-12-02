@@ -105,9 +105,9 @@
   "deletions": 0
  },
  "harryitc/docs-aidt": {
-  "additions": 1010,
-  "commits": 8,
-  "deletions": 32
+  "additions": 68939,
+  "commits": 46,
+  "deletions": 2923
  },
  "harryitc/du-an-ai": {
   "additions": 26335,
@@ -195,9 +195,9 @@
   "deletions": 42914
  },
  "harryitc/lms": {
-  "additions": 803349,
-  "commits": 1,
-  "deletions": 0
+  "additions": 828600,
+  "commits": 13,
+  "deletions": 4415
  },
  "harryitc/lms-course-manager-edx": {
   "additions": 5713,
