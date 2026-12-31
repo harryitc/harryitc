@@ -190,9 +190,9 @@
   "deletions": 3233
  },
  "harryitc/hutech-qa": {
-  "additions": 30688,
-  "commits": 37,
-  "deletions": 3103
+  "additions": 30733,
+  "commits": 40,
+  "deletions": 3148
  },
  "harryitc/langbiang": {
   "additions": 82276,
@@ -200,9 +200,9 @@
   "deletions": 42914
  },
  "harryitc/lms": {
-  "additions": 1396982,
-  "commits": 217,
-  "deletions": 90427
+  "additions": 1419253,
+  "commits": 277,
+  "deletions": 97944
  },
  "harryitc/lms-course-manager-edx": {
   "additions": 5713,
